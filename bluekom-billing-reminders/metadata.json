@@ -1,0 +1,6 @@
+{
+  "name": "Bluekom Billing Reminders",
+  "description": "WhatsApp payment reminder dispatcher and customer management dashboard for Bluekom Internet company in Somaliland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
